@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verification-page</title>
+     <link rel="stylesheet" href="./bootstrap.css">
+     <style>
+        /* section{
+            
+        }
+        .text{
+        text-align: justify;
+        padding-left: 400px;
+    }
+        .h1{
+        font-size: 32px;
+        font-weight: 400px;
+        line-height: 60px;
+    }
+    .p{
+        font-size: 25px;
+        font-weight: 100;
+    } */
+
+    .verification-container {
+  text-align: center;
+  margin: 110px auto;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+p {
+  color: #333;
+  margin-bottom: 0px;
+}
+
+.otp-inputs {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.otp-inputs input {
+  width: 85px;
+  height: 40px;
+  font-size: 24px;
+  text-align: center;
+  /* Removes default box borders */
+  border: none;
+  /* Adds the underline effect */
+  border-bottom: 2px solid #333;
+  outline: none;
+  background: transparent;
+}
+
+/* changing underline color when typing */
+.otp-inputs input:focus {
+    border-bottom-color: #007bff;
+}
+.below-sec{
+    align-content: center;
+}
+
+#signin-btn{
+        display: block;
+        font-size: 25px;
+        color: white;
+        background-color: #F3687F;
+        padding: 5px 120px;
+        border: none;
+        border-radius: 20px;
+        margin: 10px auto;
+    
+    }
+     </style>
+</head>
+<body>
+    
+
+    <div class="verification-container">
+  <h1>Verification</h1>
+  <p>Enter six digit pin</p>
+  
+  <div class="otp-inputs">
+    <input type="text" maxlength="1" />
+    <input type="text" maxlength="1" />
+    <input type="text" maxlength="1" />
+    <input type="text" maxlength="1" />
+    <input type="text" maxlength="1" />
+    <input type="text" maxlength="1" />
+  </div>
+  
+  <div class="below-sec">
+    <h2 style="font-size: 25px; margin-left: 40px; margin-bottom: 20px;">Didn't receive a code?<a style="text-decoration: none; color: #1877F2;">Resend</a></h2>
+    <button id="signin-btn" type="submit">Submit</button>
+    <h2 style="font-size: 25px; margin-left: 40px; margin-bottom: 40px;">Don't have an account?<a style="text-decoration: none; color: #1877F2;">Sign up</a></h2>
+  </div>
+</div>
+
+       <footer style="background-color: #1d1213;padding: 0px;" class="container-fluid">
+    <img  src="./image/Footer-image.png" height="220px" alt="" width="100%">
+    <div style="display:flex; justify-content: space-around; align-items: center; padding: 0px 200px;" >
+         <div>
+             <h1 style="color: white; font-size: 25px; font-weight: 600;">Library</h1>
+                <p><a id="fotlink" href="">Genres</a></p>
+                <p><a id="fotlink" href="">Languages</a></p>
+                <p><a id="fotlink" href="">Author</a></p>
+            </div>
+        <div>
+            <h1 style="color: white; font-size: 25px; font-weight: 600;">Company</h1>
+                <p><a id="fotlink" href="">About Us</a></p>
+                <p><a id="fotlink" href="">Help</a></p>
+                <p><a id="fotlink" href="">Become A Partner</a></p>
+        </div>
+        <div style="display: block;">
+            <h2 style="text-align: center; font-size: 20px; font-weight: 600; color: white;">Get the app</h2>
+            <div>
+            <button style="border: none; color: white;"><img src="./image/link-1.png" ></button>
+            <button style="border: none; color: white; border-radius: 40px;"><img src="./image/link-2.png" ></button>
+            </div>
+        </div>
+
+        
+    </div>
+
+    <hr style="width: 100%; color: white; border: 3px solid white; ">
+
+    <div style="display: flex; justify-content: space-between; color: white; padding: 0px 400px; opacity: 0.8;">
+        <div>
+            <h2 style="font-size: 24px; font-weight: 400;">Contact us: <img src="./image/Frame 519.png" alt=""> </h2>
+        </div>
+        <div>
+            <h2 style="font-size: 24px; font-weight: 400;">Terms and privacy</h2>
+        </div>
+        <div>
+            <h2 style="font-size: 24px; font-weight: 400;">Delivery & Returns</h2>
+        </div>
+    </div>
+</footer>
+
+   
+</body>
+</html>

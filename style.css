@@ -1,0 +1,167 @@
+#bttn3{
+            /* border-color: #F3687F; */
+            /* color: white; */
+}
+        /* #bttn4{
+            background-color: #F3687F;
+            color: white;
+            border-radius: 10px;
+            border: none;
+            padding: 0px;
+        } */
+
+
+
+        header::after{
+            content: "";
+            top: 0px;
+            left: 0px;
+            width: 100%;
+            height:85vh;
+            position: absolute;
+            background-image: url(./image/background.jpg);
+            background-size: 100% 120%;
+            filter: brightness(0.5);
+            background-repeat: no-repeat;
+            background-position: center;
+            /* opacity: 0.3; */
+            z-index: -1;
+        }
+        #bttn{
+            border-color: #F3687F;
+            color: white;
+        }
+        #bttn2{
+            background-color: #F3687F;
+            color: white;
+            border-radius: 10px;
+            border: none;
+        }
+        #bttn-ero{
+            background-color: #F3687F;
+            color: white;
+            padding: 10px 80px;
+            border-radius: 24px;
+            border: none;
+        }
+        #bttn-ero1{
+            background-color: #F3687F;
+            color: white;
+            padding: 10px 50px;
+            border-radius: 24px;
+            border: none;
+        }
+        #card1{
+            background-image: url(./image/romance.png);
+            background-size:100px 200px; 
+            background-repeat: no-repeat;
+            background-size: cover ;
+            /* filter: brightness(0.5); */
+            box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.918);
+        }
+          #card2{
+            background-image: url(./image/educational-books.png);
+            background-size:100px 200px; 
+            background-repeat: no-repeat;
+            background-size: cover ;
+            box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.918);
+            /* filter: brightness(0.5); */
+        }
+        #card3{
+            background-image: url(./image/children-books.png);
+            background-size:100px 200px; 
+            background-repeat: no-repeat;
+            background-size: cover ;
+            box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.918);
+            /* filter: brightness(0.5); */
+        }
+        #card3 h2::before{
+            content: "⭐";
+            /* color: yellow; */
+            /* background-color:red; */
+
+        }
+        #card4{
+            background-image: url(./image/adventure.png);
+            background-size:100px 200px; 
+            background-repeat: no-repeat;
+            background-size: cover ;
+            box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.918);
+        }
+        #card5{
+            background-image: url(./image/Christian-books.png);
+            background-size:100px 200px; 
+            background-repeat: no-repeat;
+            background-size: cover ;
+            box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.918);
+        }
+        #card6{
+            background-image: url(./image/Science-fiction.png);
+            background-size:100px 200px; 
+            background-repeat: no-repeat;
+            background-size: cover ;
+            box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.918);
+        }
+        
+        #card7{
+            background-image: url(./image/History-biography.png);
+            background-size:100px 200px; 
+            background-repeat: no-repeat;
+            background-size: cover ;
+            box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.918);
+        }
+        #card8{
+            background-image: url(./image/Articles.png);
+            background-size:100px 200px; 
+            background-repeat: no-repeat;
+            background-size: cover ;
+            box-shadow: 0px 8px 8px rgba(0, 0, 0, 0.918);
+        }
+        #ul1{
+            list-style-type: none;
+            color: white;
+            padding: 0px;
+        }
+        #ul1 li a{
+            text-decoration: none;
+            color: white;
+        }
+        #ul2{
+            list-style-type: none;
+            color: white;
+            padding: 0px;
+        }
+        #ul2 li a{
+            text-decoration: none;
+            color: white;
+        }
+        #fotbtn1{
+            background-color: #1d1213;
+            color: white;
+            border-color: white;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: 500;
+            width: 110px;
+            height: 50px;
+        }
+        #fotbtn2{
+            background-color: #F3687F;
+            border-radius: 10px;
+            color: white;
+            font-size: 20px;
+            font-weight: 500;
+            width: 110px;
+            height: 50px;
+            margin-left: 70px;
+        }
+        #fotlink{
+            font-size: 20px;
+            font-weight: 400;
+            color: white;
+            opacity: 0.8;
+        }
+        p a{
+            text-decoration: none;
+            text-align: center;
+        }
